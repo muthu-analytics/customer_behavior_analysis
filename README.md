@@ -104,7 +104,14 @@ Dashboard includes:
 - Purchase trends  
 - Subscription impact  
 - Review & discount trends  
-- Interactive filters & slicers  
+- Interactive filters & slicers
+
+### **Business Recommendations**
+-- Develop targeted campaigns to convert non-subscribers into subscribers.
+-- Focus on the Clothing and Accessories categories to maintain sales performance.
+-- Explore marketing strategies targeting Young Adult customers.
+-- Investigate the reasons behind lower sales in the Outerwear category.
+-- Monitor customer review ratings to identify opportunities to improve customer satisfaction.
 
 ### **Step 7: Final Reporting**
 - Insight summary report  
@@ -116,11 +123,11 @@ Dashboard includes:
 ## **5. Key Insights**  
 [![Customer Behaviour Dashboard](https://github.com/muthu-analytics/customer_behavior_analysis/blob/main/dashboard-customer_behaviour.png)](https://github.com/muthu-analytics/customer_behavior_analysis/blob/main/dashboard-customer_behaviour.png)
 
-- Middle-aged customers generate the highest revenue.  
-- Express shipping users spend more on average.  
-- Electronics category has the highest review ratings.  
-- Loyal customers contribute the largest revenue share.  
-- Discount usage strongly influences purchase frequency.  
+-  The business includes approximately 3.9K customers
+- Young Adult customers contribute the highest revenue and sales
+- 73% of customers are non-subscribers, while only 27% have subscriptions
+- Clothing is the top-performing category in both revenue and sales.  
+- The high percentage of non-subscribers presents   
 
 ---
 
