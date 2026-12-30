@@ -47,13 +47,13 @@ use customer;
 with customer_type as(
 select customer_id, previous_purchases,
 case
-when previous_purchases = 1 then 'New'
-when previous_purchases between 2 and 10 then 'Returning'
-else 'loyal'
-end as customer_segment
+ when previous_purchases <= 10 then 'Occasional'
+               when previous_purchases <= 30 then 'Regular'
+               else 'Loyal'
+      end as customer_segment
 from customer
 )
-select customer_segment,count(*) as Number_of_customers
+select customer_segment,count(*) as customers
 from customer_type
 group by customer_segment;
 
@@ -61,14 +61,18 @@ group by customer_segment;
 with item_counts as(
 select category,
 item_purchased,
-count(customer_id) as total_order,
+count(*) as total_order,
 row_number() over(partition by category order by count(customer_id) desc ) as item_rank
 from customer
 group by category, item_purchased
 )
-select item_rank,category, item_purchased,total_order
+select category,
+  item_rank, 
+  item_purchased,
+  total_order
 from item_counts
-where item_rank <= 3;
+where item_rank <= 3
+order by category,item_rank;
 
 -- Are customers who are repeat buyers (more than 5 previous purchases) also likely to subscribe?
 select subscription_status,
