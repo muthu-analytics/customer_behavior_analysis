@@ -83,8 +83,11 @@ group by subscription_status;
 
 -- what is the revenue contribution of each age groups?
 select
+age-group,
+count(*) as customer,
 sum(purchase_amount) as total_revenue,
-age-group
+round(avg(purchase_amount), 2) as avg_spend,
+round(100.0 * sum(purchase_amount) / sum(sum(purchase_amount)) over (), 2) as revenue_share_pct
 from customer
 group by age-group
 order by total_revenue desc;
